@@ -1,0 +1,26 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+/.idea/
+/.vscode/
+/*.exe
+/*.exe.goorb-previous
+*.test.exe
+*.prof
+*.log
+*.tmp
+/coverage.out
+/reports/
+/bin/
+/dist/
+/bench-results/
+
+# Local settings and credentials
+/config.json
+/client.json
+/exchange.json
+/leagues.json
+.env
+.env.*
+!.env.example
+*.pfx
+*.p12
+*.key

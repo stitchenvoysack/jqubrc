@@ -1,0 +1,11 @@
+// 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+// Package version provides the release number used by the UI and HTTP client.
+package version
+
+const (
+	Number        = "1.7.0"
+	HTTPEngine    = "Go net/http"
+	UserAgent     = "GoOrb/" + Number
+	Repository    = "https://github.com/ward-sentry/GoOrb"
+	HTTPUserAgent = UserAgent + " (+" + Repository + ")"
+)
